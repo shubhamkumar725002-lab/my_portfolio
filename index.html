@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shubham Kumar | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Constellation Particles -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-text">Shubham<span class="highlight">Kumar</span></span>
+            </a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#about" class="nav-link"><span class="nav-num">01.</span> About</a>
+                <a href="#skills" class="nav-link"><span class="nav-num">02.</span> Skills</a>
+                <a href="#education" class="nav-link"><span class="nav-num">03.</span> Education</a>
+                <a href="#projects" class="nav-link"><span class="nav-num">04.</span> Projects</a>
+                <a href="#experience" class="nav-link"><span class="nav-num">05.</span> Experience</a>
+                <a href="#highlights" class="nav-link"><span class="nav-num">06.</span> Highlights</a>
+                <a href="#contact" class="nav-link"><span class="nav-num">07.</span> Contact</a>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <p class="hero-subtitle">Hi, I'm</p>
+                <h1 class="hero-title">Shubham Kumar</h1>
+                <h2 class="hero-role">
+                    <span class="typing-text"></span><span class="cursor">&nbsp;</span>
+                </h2>
+                <p class="hero-description">
+                    Driven Computer Science & Engineering student at Lovely Professional University skilled in Python, C++, DBMS, and Web Automation. Dedicated to building efficient applications, solving algorithmic problems, and leading community initiatives.
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fa-solid fa-rocket"></i> View Projects
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fa-solid fa-paper-plane"></i> Get In Touch
+                    </a>
+                </div>
+
+                <div class="hero-socials">
+                    <a href="https://github.com/shubhamkumar725002-lab" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/shubham-kumar-38450b37a/" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:shubhamkumar725002@gmail.com" class="social-icon" title="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                    <a href="tel:+917250026055" class="social-icon" title="Phone Call">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll down">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- 01. About Me Section -->
+        <section id="about" class="section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="section-num">01.</span> About Me
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        Hello! I'm <strong class="text-gradient">Shubham Kumar</strong>, a Computer Science and Engineering undergraduate at <strong class="text-cyan">Lovely Professional University</strong>, Phagwara. I have a solid foundation in programming languages like Python and C++, database management systems, and web application development.
+                    </p>
+                    <p>
+                        My journey in software engineering is fueled by <strong class="text-cyan">Problem-Solving Grit</strong> and <strong class="text-purple">Leadership Skills</strong>. Whether it's crafting GUI-based calculators, engineering web apps with local state persistence, or diving into web automation scripts, I enjoy building tools that solve real problems.
+                    </p>
+                    <p>
+                        Beyond technical coding, I actively participate in community development initiatives. I led an environmental awareness campaign under the Times of India TCTC initiative, registering over 250 students across schools, and reached the Top 20 in a national coding hackathon.
+                    </p>
+
+                    <div class="about-badges">
+                        <span class="badge"><i class="fa-brands fa-python"></i> Python & C++ Developer</span>
+                        <span class="badge"><i class="fa-solid fa-database"></i> DBMS & Web Automation</span>
+                        <span class="badge"><i class="fa-solid fa-trophy"></i> Top 20 Hackathon Finalist</span>
+                        <span class="badge"><i class="fa-solid fa-users"></i> Leadership & Teamwork</span>
+                    </div>
+                </div>
+
+                <div class="about-image-container">
+                    <div class="image-wrapper">
+                        <div class="avatar-card">
+                            <div class="avatar-img-wrapper">
+                                <img src="profile.jpg" alt="Shubham Kumar" class="profile-img">
+                            </div>
+                            <h3 class="avatar-name">Shubham Kumar</h3>
+                            <p class="avatar-title">B.Tech CSE Student & Developer</p>
+                            <div class="avatar-tags">
+                                <span>#Python</span>
+                                <span>#CPP</span>
+                                <span>#WebDev</span>
+                                <span>#LPU</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02. Skills & Proficiency Section -->
+        <section id="skills" class="section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="section-num">02.</span> Skills & Proficiency
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Card 1: Programming Languages -->
+                <div class="skills-card">
+                    <div class="card-header">
+                        <i class="fa-solid fa-code card-icon"></i>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-brands fa-python"></i> Python</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-code"></i> C++</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-brands fa-html5"></i> HTML5 & CSS3</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-database"></i> SQL</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Database & Automation -->
+                <div class="skills-card">
+                    <div class="card-header">
+                        <i class="fa-solid fa-gears card-icon"></i>
+                        <h3>Technologies & Databases</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-server"></i> DBMS</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 88%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-table"></i> MySQL</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-robot"></i> Web Automation</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 88%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-cubes"></i> Flask & Frameworks</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Tools & Soft Skills -->
+                <div class="skills-card">
+                    <div class="card-header">
+                        <i class="fa-solid fa-user-astronaut card-icon"></i>
+                        <h3>Tools & Soft Skills</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-brands fa-github"></i> GitHub & Version Control</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-laptop-code"></i> VSCode</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-puzzle-piece"></i> Problem Solving</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 88%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-people-group"></i> Teamwork & Leadership</span>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 92%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03. Education Section -->
+        <section id="education" class="section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="section-num">03.</span> Education
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="education-timeline">
+                <!-- University -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Bachelor of Technology - Computer Science and Engineering</h3>
+                            <span class="timeline-tag">Aug 2025 - Present</span>
+                        </div>
+                        <h4 class="school-name"><i class="fa-solid fa-graduation-cap"></i> Lovely Professional University (LPU)</h4>
+                        <p class="school-location"><i class="fa-solid fa-location-dot"></i> Phagwara, Punjab &bull; <strong>CGPA: 6.4</strong></p>
+                        <p class="timeline-description">
+                            Pursuing undergraduate degree in Computer Science and Engineering with core focus on Data Structures & Algorithms, Object-Oriented Programming in C++/Python, Database Systems (DBMS & SQL), and Web Technologies.
+                        </p>
+                        <div class="edu-highlights">
+                            <span><i class="fa-solid fa-check"></i> Computer Science Core</span>
+                            <span><i class="fa-solid fa-check"></i> Problem Solving & Hackathons</span>
+                            <span><i class="fa-solid fa-check"></i> Community Leadership Projects</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class 12 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Class XII - Higher Secondary Education</h3>
+                            <span class="timeline-tag">May 2023 - Mar 2024</span>
+                        </div>
+                        <h4 class="school-name"><i class="fa-solid fa-school"></i> Captain International School</h4>
+                        <p class="school-location"><i class="fa-solid fa-location-dot"></i> Darbhanga, Bihar &bull; <strong>Percentage: 70.4%</strong></p>
+                        <p class="timeline-description">
+                            Completed Higher Secondary education specializing in Science stream (Physics, Chemistry, Mathematics) along with Computer Applications. Built fundamental interest in mathematical logic and programming.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Class 10 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Class X - Secondary Education</h3>
+                            <span class="timeline-tag">May 2021 - Mar 2022</span>
+                        </div>
+                        <h4 class="school-name"><i class="fa-solid fa-school"></i> Devasthaly Vidyapeth</h4>
+                        <p class="school-location"><i class="fa-solid fa-location-dot"></i> Darbhanga, Bihar &bull; <strong>Percentage: 84%</strong></p>
+                        <p class="timeline-description">
+                            Achieved high academic excellence in Secondary Board examinations with strong distinction in Mathematics, Science, and Analytical Studies.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04. Projects Section -->
+        <section id="projects" class="section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="section-num">04.</span> Featured Projects
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: GUI Calculator -->
+                <div class="project-card">
+                    <div class="project-top">
+                        <div class="project-folder">
+                            <i class="fa-solid fa-calculator"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/shubhamkumar725002-lab" target="_blank" rel="noopener noreferrer" title="View Source on GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <button class="icon-btn demo-btn-calc" onclick="openCalculatorModal()" title="Launch Live Interactive Calculator">
+                                <i class="fa-solid fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <h3 class="project-title">GUI Calculator in Python</h3>
+                    <p class="project-subtitle">Feb 2026 - Mar 2026 | Python & Tkinter Engine</p>
+
+                    <ul class="project-details">
+                        <li><i class="fa-solid fa-caret-right"></i> Developed a GUI-based calculator using Python and Tkinter for basic arithmetic and scientific operations.</li>
+                        <li><i class="fa-solid fa-caret-right"></i> Implemented addition, subtraction, multiplication, division, exponentiation, and decimal input handling.</li>
+                        <li><i class="fa-solid fa-caret-right"></i> Added robust input validation and error handling (such as division by zero) with an intuitive user interface.</li>
+                        <li><i class="fa-solid fa-caret-right"></i> Designed responsive layout and keybinding handlers for seamless keyboard and mouse interactions.</li>
+                    </ul>
+
+                    <div class="project-tech-stack">
+                        <span>Python</span>
+                        <span>Tkinter</span>
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="project-action">
+                        <button class="btn btn-sm btn-primary" onclick="openCalculatorModal()">
+                            <i class="fa-solid fa-calculator"></i> Launch Live Calculator App
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2: Interactive To-Do List -->
+                <div class="project-card">
+                    <div class="project-top">
+                        <div class="project-folder">
+                            <i class="fa-solid fa-list-check"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/shubhamkumar725002-lab" target="_blank" rel="noopener noreferrer" title="View Source on GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <button class="icon-btn demo-btn-todo" onclick="openTodoModal()" title="Launch Live Interactive To-Do Manager">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <h3 class="project-title">Interactive To-Do List Application</h3>
+                    <p class="project-subtitle">March 2026 - April 2026 | Web App with Local Storage</p>
+
+                    <ul class="project-details">
+                        <li><i class="fa-solid fa-caret-right"></i> Developed an interactive web-based To-Do List for creating, completing, and deleting daily tasks efficiently.</li>
+                        <li><i class="fa-solid fa-caret-right"></i> Implemented Local Storage persistence to maintain task history and user data across browser sessions.</li>
+                        <li><i class="fa-solid fa-caret-right"></i> Designed a simple, responsive, and user-friendly interface for fast task organization and priority filtering.</li>
+                        <li><i class="fa-solid fa-caret-right"></i> Integrated backend stack including Flask, OpenCV, NumPy, HTML5, CSS3, and JavaScript logic.</li>
+                    </ul>
+
+                    <div class="project-tech-stack">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>OpenCV</span>
+                        <span>NumPy</span>
+                        <span>LocalStorage</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="project-action">
+                        <button class="btn btn-sm btn-outline" onclick="openTodoModal()">
+                            <i class="fa-solid fa-list-check"></i> Launch Live To-Do App
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05. Experience & Certifications -->
+        <section id="experience" class="section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="section-num">05.</span> Training & Certifications
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="exp-cert-grid">
+                <!-- Training & Community Work -->
+                <div class="exp-card">
+                    <div class="exp-badge-top"><i class="fa-solid fa-hand-holding-heart"></i> Community Training</div>
+                    <h3>Community Development Programme (CDP)</h3>
+                    <h4 class="exp-org">Lovely Professional University | Certificate</h4>
+                    <p class="exp-date"><i class="fa-regular fa-calendar"></i> Jun 2026 - Jul 2026</p>
+                    <h5 class="exp-project-title">Environmental Awareness Initiative — Times of India TCTC 2026</h5>
+
+                    <ul class="exp-bullets">
+                        <li><i class="fa-solid fa-check"></i> Conducted environmental awareness sessions at local schools as part of the Times of India TCTC 2026 initiative, engaging students on sustainability practices.</li>
+                        <li><i class="fa-solid fa-check"></i> Registered 250+ students on the official TCTC platform (<code>toitctc.com</code>), managing outreach and data entry across multiple school visits.</li>
+                        <li><i class="fa-solid fa-check"></i> Completed the mandatory CDP requirement independently, coordinating logistics, school permissions, and session scheduling end-to-end.</li>
+                    </ul>
+                </div>
+
+                <!-- Certificates List -->
+                <div class="cert-card">
+                    <div class="exp-badge-top"><i class="fa-solid fa-certificate"></i> Verified Certifications</div>
+                    <h3>Certificates & Professional Training</h3>
+                    
+                    <div class="cert-list">
+                        <div class="cert-item">
+                            <div class="cert-icon"><i class="fa-solid fa-brain"></i></div>
+                            <div class="cert-info">
+                                <h4>Introduction to Artificial Intelligence</h4>
+                                <p class="cert-issuer">Infosys Springboard</p>
+                            </div>
+                            <span class="cert-date">Sep 2025</span>
+                        </div>
+
+                        <a href="https://learn.saylor.org/pluginfile.php/1/tool_certificate/issues/1770129378/8833256923SK.pdf" target="_blank" rel="noopener noreferrer" class="cert-item cert-item-link">
+                            <div class="cert-icon"><i class="fa-solid fa-network-wired"></i></div>
+                            <div class="cert-info">
+                                <h4>Elementary Data Structures <i class="fa-solid fa-arrow-up-right-from-square cert-link-icon"></i></h4>
+                                <p class="cert-issuer">Saylor Academy &bull; <span class="text-cyan">View Certificate</span></p>
+                            </div>
+                            <span class="cert-date">Sep 2025</span>
+                        </a>
+
+                        <a href="https://drive.google.com/file/d/12EfVePaNdMUYX54EEE5LNEDYLOk34s4R/view" target="_blank" rel="noopener noreferrer" class="cert-item cert-item-link">
+                            <div class="cert-icon"><i class="fa-solid fa-user-gear"></i></div>
+                            <div class="cert-info">
+                                <h4>Leadership Fundamental <i class="fa-solid fa-arrow-up-right-from-square cert-link-icon"></i></h4>
+                                <p class="cert-issuer">Edutech Hub &bull; <span class="text-cyan">View Certificate</span></p>
+                            </div>
+                            <span class="cert-date">Mar 2026</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06. Key Highlights Section -->
+        <section id="highlights" class="section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="section-num">06.</span> Key Highlights & Stats
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-trophy"></i></div>
+                    <div class="stat-number">Top 20</div>
+                    <div class="stat-label">Coding Hackathon Finalist</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-code"></i></div>
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">DSA Problems Solved</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-users-line"></i></div>
+                    <div class="stat-number">250+</div>
+                    <div class="stat-label">Students Registered in CDP</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-certificate"></i></div>
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Verified Certifications</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 07. Contact Section -->
+        <section id="contact" class="section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="section-num">07.</span> Get In Touch
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 class="contact-subtitle">Let's Connect</h3>
+                    <p class="contact-text">
+                        Whether you have a project opportunity, want to collaborate on Python & C++ development, or discuss software engineering and web automation, feel free to reach out!
+                    </p>
+
+                    <div class="contact-links">
+                        <a href="mailto:shubhamkumar725002@gmail.com" class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-detail">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-val">shubhamkumar725002@gmail.com</span>
+                            </div>
+                        </a>
+
+                        <a href="tel:+917250026055" class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-detail">
+                                <span class="contact-label">Mobile</span>
+                                <span class="contact-val">+91 7250026055</span>
+                            </div>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/shubham-kumar-38450b37a/" target="_blank" rel="noopener noreferrer" class="contact-item">
+                            <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                            <div class="contact-detail">
+                                <span class="contact-label">LinkedIn</span>
+                                <span class="contact-val">shubham-kumar-38450b37a</span>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/shubhamkumar725002-lab" target="_blank" rel="noopener noreferrer" class="contact-item">
+                            <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                            <div class="contact-detail">
+                                <span class="contact-label">GitHub</span>
+                                <span class="contact-val">shubhamkumar725002-lab</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-card">
+                    <form id="contact-form" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="your.email@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="Hello Shubham..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <div id="form-feedback" class="form-feedback hidden">
+                        <i class="fa-solid fa-circle-check"></i> Thank you! Your message has been sent successfully.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Designed & Built by <span class="highlight">Shubham Kumar</span></p>
+            <p class="footer-sub">&copy; 2026 Shubham Kumar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Calculator Modal -->
+    <div id="calc-modal" class="modal">
+        <div class="modal-overlay" onclick="closeCalculatorModal()"></div>
+        <div class="modal-content calc-modal-content">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-calculator text-cyan"></i> GUI Scientific Calculator</h3>
+                <button class="close-btn" onclick="closeCalculatorModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="calculator-wrapper">
+                    <!-- Display -->
+                    <div class="calc-display-screen">
+                        <div id="calc-history" class="calc-history"></div>
+                        <div id="calc-current" class="calc-current">0</div>
+                    </div>
+                    <!-- Keypad -->
+                    <div class="calc-keypad">
+                        <!-- Row 1 Scientific -->
+                        <button class="calc-btn btn-func" onclick="calcFunc('sin')">sin</button>
+                        <button class="calc-btn btn-func" onclick="calcFunc('cos')">cos</button>
+                        <button class="calc-btn btn-func" onclick="calcFunc('tan')">tan</button>
+                        <button class="calc-btn btn-func" id="deg-rad-btn" onclick="toggleDegRad()">DEG</button>
+                        <button class="calc-btn btn-danger" onclick="calcClear()">AC</button>
+
+                        <!-- Row 2 Scientific -->
+                        <button class="calc-btn btn-func" onclick="calcFunc('log')">log</button>
+                        <button class="calc-btn btn-func" onclick="calcFunc('ln')">ln</button>
+                        <button class="calc-btn btn-func" onclick="calcFunc('sqrt')">&radic;</button>
+                        <button class="calc-btn btn-func" onclick="calcInput('^')">x^y</button>
+                        <button class="calc-btn btn-func" onclick="calcFunc('del')">&#9003;</button>
+
+                        <!-- Row 3 Numbers & Ops -->
+                        <button class="calc-btn btn-func" onclick="calcInput('(')">(</button>
+                        <button class="calc-btn btn-func" onclick="calcInput(')')">)</button>
+                        <button class="calc-btn btn-func" onclick="calcFunc('pi')">&pi;</button>
+                        <button class="calc-btn btn-func" onclick="calcFunc('e')">e</button>
+                        <button class="calc-btn btn-op" onclick="calcInput('/')">&divide;</button>
+
+                        <!-- Row 4 -->
+                        <button class="calc-btn btn-num" onclick="calcInput('7')">7</button>
+                        <button class="calc-btn btn-num" onclick="calcInput('8')">8</button>
+                        <button class="calc-btn btn-num" onclick="calcInput('9')">9</button>
+                        <button class="calc-btn btn-func" onclick="calcFunc('fact')">n!</button>
+                        <button class="calc-btn btn-op" onclick="calcInput('*')">&times;</button>
+
+                        <!-- Row 5 -->
+                        <button class="calc-btn btn-num" onclick="calcInput('4')">4</button>
+                        <button class="calc-btn btn-num" onclick="calcInput('5')">5</button>
+                        <button class="calc-btn btn-num" onclick="calcInput('6')">6</button>
+                        <button class="calc-btn btn-func" onclick="calcFunc('sqr')">x&sup2;</button>
+                        <button class="calc-btn btn-op" onclick="calcInput('-')">-</button>
+
+                        <!-- Row 6 -->
+                        <button class="calc-btn btn-num" onclick="calcInput('1')">1</button>
+                        <button class="calc-btn btn-num" onclick="calcInput('2')">2</button>
+                        <button class="calc-btn btn-num" onclick="calcInput('3')">3</button>
+                        <button class="calc-btn btn-op" onclick="calcInput('+')">+</button>
+                        <button class="calc-btn btn-action span-2" onclick="calcEqual()">=</button>
+
+                        <!-- Row 7 -->
+                        <button class="calc-btn btn-num span-2" onclick="calcInput('0')">0</button>
+                        <button class="calc-btn btn-num" onclick="calcInput('.')">.</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive To-Do List Application Modal -->
+    <div id="todo-modal" class="modal">
+        <div class="modal-overlay" onclick="closeTodoModal()"></div>
+        <div class="modal-content todo-modal-content">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-list-check text-cyan"></i> Interactive To-Do List Manager</h3>
+                <button class="close-btn" onclick="closeTodoModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="todo-app-wrapper">
+                    <p class="todo-subtitle">Task manager with browser <code>LocalStorage</code> persistence:</p>
+                    <div class="todo-input-group">
+                        <input type="text" id="todo-input" placeholder="Add a new task..." onkeypress="handleTodoKeyPress(event)">
+                        <button class="btn btn-primary" onclick="addTodoTask()">
+                            <i class="fa-solid fa-plus"></i> Add
+                        </button>
+                    </div>
+                    <div class="todo-stats">
+                        <span id="todo-count">0 tasks remaining</span>
+                        <button class="btn-text-danger" onclick="clearCompletedTodos()">Clear Completed</button>
+                    </div>
+                    <ul id="todo-list" class="todo-list">
+                        <!-- Dynamic items will render here -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Script -->
+    <script src="script.js"></script>
+</body>
+</html>
